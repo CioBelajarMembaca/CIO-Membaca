@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20b8bd">
+  <meta name="description" content="Aplikasi belajar abjad dan mengeja suku kata untuk anak usia 4 tahun ke atas.">
+  <title>Ayo Membaca! — Belajar Abjad</title>
+  <link rel="icon" type="image/jpeg" href="assets/maskot-belajar.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="brandHome" aria-label="Kembali ke beranda">
+      <img src="assets/maskot-belajar.jpg" alt="" class="brand-icon">
+      <span>Ayo Membaca!</span>
+    </button>
+    <button class="back-button" id="backButton" type="button">← Kembali</button>
+  </header>
+
+  <main id="app" class="app-shell">
+    <section id="homePage" class="page home-page">
+      <div class="hero">
+        <img src="assets/maskot-belajar.jpg" alt="Maskot anak sedang membaca buku" class="hero-image">
+        <div class="hero-copy">
+          <p class="eyebrow">BELAJAR SAMBIL BERMAIN</p>
+          <h1>Halo, teman kecil! 👋</h1>
+          <p>Ayo kenalan dengan huruf dan belajar mengeja bersama.</p>
+        </div>
+      </div>
+      <div class="menu-grid">
+        <button class="menu-card alphabet-card" data-go="alphabet">
+          <span class="menu-emoji">🔤</span><strong>Belajar Abjad</strong>
+          <small>Kenali huruf A sampai Z</small><span class="card-arrow">Mulai →</span>
+        </button>
+        <button class="menu-card syllable-card" data-go="syllables">
+          <span class="menu-emoji">📖</span><strong>Belajar Suku Kata</strong>
+          <small>Ba, bi, bu, be, bo...</small><span class="card-arrow">Mulai →</span>
+        </button>
+      </div>
+      <p class="tip">💡 Tekan huruf atau suku kata untuk mendengarkan bunyinya.</p>
+    </section>
+
+    <section id="lessonPage" class="page lesson-page" hidden>
+      <div class="lesson-heading">
+        <p class="eyebrow" id="lessonEyebrow">KENALI HURUF</p>
+        <h1 id="lessonTitle">Huruf A</h1>
+        <p id="lessonSubtitle">A seperti Apel</p>
+      </div>
+      <div class="learning-card">
+        <button class="sound-card" id="soundCard" type="button" aria-label="Dengarkan pelajaran">
+          <span class="big-letter" id="bigLetter">A</span>
+          <span class="sound-hint">🔊 Tekan untuk mendengar</span>
+        </button>
+        <div class="example-panel">
+          <span class="example-icon" id="exampleIcon">🍎</span>
+          <div><span class="example-label">CONTOH</span><strong id="exampleText">A untuk Apel</strong></div>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progressText">1 dari 26</span><span id="progressPercent">4%</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="lesson-controls">
+        <button class="nav-button secondary" id="prevButton" type="button">← Sebelumnya</button>
+        <button class="nav-button primary" id="nextButton" type="button">Selanjutnya →</button>
+      </div>
+      <p class="tip lesson-tip">🌟 Hebat! Dengarkan berulang kali, ya.</p>
+    </section>
+  </main>
+  <footer>© Ayo Membaca! · Belajar dengan gembira 🌈</footer>
+  <script src="app.js"></script>
+</body>
+</html>
