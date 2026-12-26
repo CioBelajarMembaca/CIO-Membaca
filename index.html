@@ -4,6 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#20b8bd">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Ayo Membaca!">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <meta name="description" content="Aplikasi belajar abjad dan mengeja suku kata untuk anak usia 4 tahun ke atas.">
   <title>Ayo Membaca! — Belajar Abjad</title>
   <link rel="icon" type="image/jpeg" href="assets/maskot-belajar.jpg">
@@ -70,5 +76,13 @@
   </main>
   <footer>© Ayo Membaca! · Belajar dengan gembira 🌈</footer>
   <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch((error) => console.error("Service Worker gagal didaftarkan:", error));
+      });
+    }
+  </script>
 </body>
 </html>
