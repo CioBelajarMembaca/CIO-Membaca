@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Ayo Membaca! — Belajar Abjad",
+  "short_name": "Ayo Membaca",
+  "description": "Aplikasi belajar abjad dan mengeja suku kata untuk anak usia 4 tahun ke atas.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fbef",
+  "theme_color": "#20b8bd",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
